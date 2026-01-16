@@ -1,0 +1,7 @@
+{
+  "name": "TributoSmart AI",
+  "description": "Uma plataforma inteligente para consulta e análise de tributos e legislação da Receita Federal usando IA com busca em tempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
